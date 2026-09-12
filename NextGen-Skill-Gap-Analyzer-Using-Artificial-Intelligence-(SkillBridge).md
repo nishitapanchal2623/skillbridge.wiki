@@ -1,10 +1,8 @@
-** Welcome
-> Welcome to the official documentation wiki of NextGen Skill Gap Analyzer Using Artificial Intelligence (CareerLens / SkillBridge). This wiki contains complete weekly progress logs, system architecture details, implementation modules, testing reports, and project documentation developed throughout the semester.  
+# NextGen Skill Gap Analyzer Using Artificial Intelligence (SkillBridge)
 
-> Developed by Mahee B. Trivedi (241106100), Nisheeta G. Panchal (241106110), Meet H. Parajapat (241106124), and Vidhi A. Borse (251206001) under the guidance of Dr. U. M. Patil at R. C. Patel Institute of Technology, Shirpur (Department of Computer Science & Engineering - Data Science).  
+**Welcome**
+Welcome to the official documentation wiki of NextGen Skill Gap Analyzer Using Artificial Intelligence[cite: 3]. Developed by Mahee B. Trivedi (241106100), Nisheeta G. Panchal (241106110), Meet H. Parajapat (241106124), and Vidhi A. Borse (251206001) under the guidance of Dr. U. M. Patil at R. C. Patel Institute of Technology, Shirpur[cite: 3].
 
-> The project focuses on creating an AI-powered web platform that analyzes candidate resumes against target job profiles to identify missing technical skills, recommend suitable career tracks, and provide step-by-step career development roadmaps.
- 
 ---
 
 **Project Overview**
